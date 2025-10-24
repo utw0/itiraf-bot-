@@ -1,6 +1,20 @@
 # İtiraf Botu
 
 Discord sunucuları için modern, oyun temalı itiraf botu. Anonim/açık itiraf, kategori seçimi, moderasyon onayı, raporlama, oy verme ve yorum desteği sunar. Panel ve itiraf görselleri ile şık bir şekilde render edilir.
+## Kurulum
+- .env dosyası oluşturun altaki gibi;
+
+```
+DISCORD_TOKEN=
+CLIENT_ID=
+GUILD_ID=
+CONFESSION_LOG_CHANNEL_ID=
+CONFESSION_CHANNEL_ID=
+REPORT_CHANNEL_ID=
+CONFESSION_CATEGORIES=İlişkiler,Sunucu,Günlük,Gündem,Kişi,Diğer
+MOD_ROLE_ID=
+CONFESSION_PUBLISH_CHANNELS=tasarım:1379020470376071210,ekip:1379020471860723784,gif:1384111404293947503,nsfw:456789012345678901,clan:567890123456789012
+```
 
 ## Özellikler
 - İtiraf Gönderimi
